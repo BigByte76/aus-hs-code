@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tariff Schedule 3 Navigator</title>
+<meta name="description" content="Browse and search Schedule 3 of the Customs Tariff Act 1995: sections, chapters, headings, tariff lines, statistical codes, chapter notes and Tariff Concession Orders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="app.css">
+<script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preload" href="data/tree.json" as="fetch" crossorigin fetchpriority="high">
+</head>
+<body>
+<a class="skip" id="skip" href="#app">Skip to content</a>
+<header class="top">
+  <div class="topin">
+    <a class="brand" href="#" aria-label="Schedule 3 home"><span class="brand-n">3</span><span class="brand-t">Customs Tariff<br>Schedule 3</span></a>
+    <search class="sbox">
+      <form id="sform">
+        <label class="vh" for="q">Search the tariff</label>
+        <input id="q" name="q" type="search" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" aria-keyshortcuts="/" placeholder="Search goods, codes or TCOs, e.g. laptop, 8471.30, cordless drill">
+        <kbd class="kbd" aria-hidden="true">/</kbd>
+      </form>
+    </search>
+    <nav class="topnav" aria-label="Main">
+      <a href="#rules">Interpretation rules</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch to dark theme" title="Switch theme"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main id="app" tabindex="-1"><p class="loading">Loading the tariff…</p></main>
+<footer class="foot">
+  <div class="footin">
+    <p id="srcline">Source: Customs Tariff Act 1995 (Cth) Schedule 3, Compilation No. 100 (4 July 2026), as published by the Australian Border Force.</p>
+    <p>An unofficial navigation aid. Check the <a href="https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3" target="_blank" rel="noopener">ABF current tariff</a> and the TCO register before relying on a classification or rate.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="vh" id="announce" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
